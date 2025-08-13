@@ -23,3 +23,11 @@ class QuadradoRedondo(Figura):
         for _ in range(4):
             self.t.forward(tamanho)
             self.t.right(90)
+
+#classe de criação de um triângulo.
+class Triangulo(Figura):
+    def dese(self, tamanho):
+        for _ in range(3):
+            self.t.forward(tamanho)
+            self.t.right(120)
+
