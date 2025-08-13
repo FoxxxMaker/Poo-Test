@@ -37,6 +37,13 @@ class Circulo(Figura):
     def dese(self, raio):
         self.t.circle(raio)
 
+# classe de criação de um hexágono.
+class Hexagono(Figura):
+    def dese(self, tamanho):
+        for _ in range(6):
+            self.t.forward(tamanho)
+            self.t.right(60)
+
 
 # agora, criaremos os objetos específicos para cada forma geométrica.
 
@@ -57,5 +64,7 @@ triangulo.dese(40)
 quadrado = QuadradoRedondo("brown", "turtle")
 quadrado.movintacao(-10, -10)
 quadrado.dese(50)
+
+# Extra:  Hexágono
 
 turtle.done() #trabalho finalizado.
