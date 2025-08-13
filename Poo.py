@@ -16,3 +16,10 @@ class Figura:
         self.t.pendown()
         
     # def desenhar(self, ):
+
+#classe de criação de um quadrado.
+class QuadradoRedondo(Figura):
+    def dese(self, tamanho):
+        for _ in range(4):
+            self.t.forward(tamanho)
+            self.t.right(90)
