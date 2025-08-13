@@ -57,3 +57,5 @@ triangulo.dese(40)
 quadrado = QuadradoRedondo("brown", "turtle")
 quadrado.movintacao(-10, -10)
 quadrado.dese(50)
+
+turtle.done() #trabalho finalizado.
