@@ -51,3 +51,9 @@ circulo.dese(50)
 triangulo = Triangulo("red", "turtle")
 triangulo.movintacao(50, -50)
 triangulo.dese(40)
+
+# quadrado
+
+quadrado = QuadradoRedondo("brown", "turtle")
+quadrado.movintacao(-10, -10)
+quadrado.dese(50)
