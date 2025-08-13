@@ -38,3 +38,10 @@ class Circulo(Figura):
         self.t.circle(raio)
 
 
+# agora, criaremos os objetos específicos para cada forma geométrica.
+
+# Circulo
+
+circulo = Circulo("blue", "turtle")
+circulo.movintacao(10, 0)
+circulo.dese(50)
