@@ -45,3 +45,9 @@ class Circulo(Figura):
 circulo = Circulo("blue", "turtle")
 circulo.movintacao(10, 0)
 circulo.dese(50)
+
+# Triangulo
+
+triangulo = Triangulo("red", "turtle")
+triangulo.movintacao(50, -50)
+triangulo.dese(40)
