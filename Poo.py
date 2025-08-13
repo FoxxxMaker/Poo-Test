@@ -66,5 +66,8 @@ quadrado.movintacao(-10, -10)
 quadrado.dese(50)
 
 # Extra:  Hexágono
+hexagono = Hexagono("green", "turtle")
+hexagono.movintacao(-50, 50)
+hexagono.dese(60)
 
 turtle.done() #trabalho finalizado.
