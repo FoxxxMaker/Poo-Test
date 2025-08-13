@@ -31,3 +31,10 @@ class Triangulo(Figura):
             self.t.forward(tamanho)
             self.t.right(120)
 
+# classe de criação de um circulo.
+
+class Circulo(Figura):
+    def dese(self, raio):
+        self.t.circle(raio)
+
+
